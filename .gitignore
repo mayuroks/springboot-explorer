@@ -52,9 +52,6 @@ Thumbs.db
 *.log
 logs/
 
-### IDE ###
-*.iml
-*.sublime-workspace
 
 ### Node (if used) ###
 node_modules/
